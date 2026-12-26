@@ -1,3 +1,24 @@
+<!-- RESUMEN-SENCILLO-INICIO -->
+### En palabras sencillas
+
+**¿Qué es?**
+Este perfil presenta a ElGuada90 (EG90 Digital Solution), desarrollador de software y proveedor de soluciones tecnológicas para empresas.
+
+**¿Cómo funciona?**
+Aquí se muestran las áreas de trabajo: aplicaciones web, APIs, automatizaciones, análisis de datos y tableros. A partir de una conversación se entiende el problema, se acuerda un alcance pequeño y se construye la solución.
+
+**¿A quién está dirigido?**
+A empresas y personas que necesitan una aplicación, un tablero de indicadores o automatizar tareas, y a equipos que buscan apoyo técnico.
+
+**Beneficios y alcance**
+Soluciones prácticas para reducir trabajo manual y mejorar el control de la información. Este perfil es de presentación y contacto; cada desarrollo se acuerda y cotiza por separado.
+
+**Soporte técnico**
+
+Para consultas o reportes: correo [guadamuz1977@gmail.com](mailto:guadamuz1977@gmail.com) o WhatsApp [+507 6377 1478](https://wa.me/50763771478). Al reportar un problema indica qué página o función usaste, qué intentaste hacer y qué mensaje apareció. No envíes contraseñas ni datos confidenciales.
+
+<!-- RESUMEN-SENCILLO-FIN -->
+
 <h1 data-importer="text" align="left">ElGuada90 👋</h1>
 
 ###
